@@ -1,16 +1,19 @@
+<img src="./turk-hava-banner-istanbul.webp" width="100%" alt="Çamlıca'da dalgalanan Türk bayrağı, İstanbul manzarası, F-16 ve F-4 uçakları" />
+
 # Selam! Ben Baki 👋
 
 ### Yazılım Mühendisi Adayı | AI Meraklısı | Savunma Sanayi Araştırmacısı
 
-İnönü Üniversitesi'nde Yazılım Mühendisliği 3. sınıf öğrencisiyim. Disiplinli bir çalışma rutinini, mühendislik etiği ve sürekli gelişimle birleştirmeyi seviyorum. Sadece kod yazmakla kalmıyor, sistemlerin arkasındaki mantığı ve donanım-yazılım uyumunu keşfetmekten keyif alıyorum. Özellikle havacılığa ayrı bir ilgim var.
+İnönü Üniversitesi'nde Yazılım Mühendisliği 4. sınıf öğrencisiyim. Disiplinli bir çalışma rutinini, mühendislik etiği ve sürekli gelişimle birleştirmeyi seviyorum. Sadece kod yazmakla kalmıyor, sistemlerin arkasındaki mantığı ve donanım-yazılım uyumunu keşfetmekten keyif alıyorum. Özellikle havacılığa ayrı bir ilgim var.
 
 ---
 
 ### 🚀 Nelerle Uğraşıyorum?
 
 - 🎓 **Eğitim:** İnönü Üniversitesi Yazılım Mühendisliği öğrencisi & Sanayi ve Teknoloji Bakanlığı Yapay Zeka Uzmanlık Programı katılımcısıyım.
-- 🛠️ **Projeler:** - **Akıllı Sözlük:** Java, Spring Boot ve React kullanarak geliştirdiğimiz modern bir sözlük uygulaması. Aslında bir sözlükten çok daha fazlası
-  - **Custom Quadcopter:** Sıfırdan hem donanımını hem de kontrol mantığını kurguladığım drone projem. Uçuş kontrol yazılımınıda kendim yapmaya çalışıyorum 
+- 🛠️ **Projeler:**
+  - **Akıllı Sözlük:** Java, Spring Boot ve React kullanarak geliştirdiğimiz modern bir sözlük uygulaması. Aslında bir sözlükten çok daha fazlası
+  - **Custom Quadcopter:** Sıfırdan hem donanımını hem de kontrol mantığını kurguladığım drone projem. Uçuş kontrol yazılımını da kendim yapmaya çalışıyorum
 
 ---
 
@@ -33,19 +36,23 @@
 ### Kişisel Hayatta Ben
 Teknik dünyanın dışında, hayatımı dengeleyen ilgi alanlarım:
 
-- 🏛️ **Felsefe & Tarih:** Stoa felsefesi ve genel tarih üzerine okumalar yapıyorum. 
+- 🏛️ **Felsefe & Tarih:** Stoa felsefesi ve genel tarih üzerine okumalar yapıyorum.
 - 🚴 **Bisiklet:** Bölgesel yarışlarda derecesi olan kendi halinde bir bisikletçiyim.
 - ✈️ **Askeri Teknoloji:** Savunma sanayi ve muharip uçaklar üzerine araştırmalar yapmayı seviyorum.
-- 🏎️ **Motorsporları:** F1 ve motorsporlarındaki mühendislik detaylarını çok ilgimi çekiyor.
+- 🏎️ **Motorsporları:** F1 ve motorsporlarındaki mühendislik detayları çok ilgimi çekiyor.
 
 ---
 
-
 ### 📫 Bana Ulaşın
 
-- **LinkedIn:** [linkedin.com/in/baki-aslanhan](https://linkedin.com/in/YOUR_PROFILE)
+- **LinkedIn:** [linkedin.com/in/baki-aslanhan](https://linkedin.com/in/baki-aslanhan)
 - **Instagram:** [@baki_aslnh](https://www.instagram.com/baki_aslnh/)
 - **E-posta:** [bakiaslanhan001@gmail.com](mailto:bakiaslanhan001@gmail.com)
 
-                                  "Bir kere sınırı aşan için artık sınır yoktur."
-                                                                            - Epiktetos
+<div align="center">
+
+*"Bir kere sınırı aşan için artık sınır yoktur."*
+<br/>
+**Epiktetos**
+
+</div>
