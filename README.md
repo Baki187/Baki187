@@ -45,7 +45,7 @@ Teknik dünyanın dışında, hayatımı dengeleyen ilgi alanlarım:
 
 ### 📫 Bana Ulaşın
 
-- **LinkedIn:** [linkedin.com/in/baki-aslanhan](https://linkedin.com/in/baki-aslanhan)
+- **LinkedIn:- **LinkedIn:** [linkedin.com/in/muhammed-baki-aslanhan-6248a9295](https://www.linkedin.com/in/muhammed-baki-aslanhan-6248a9295)
 - **Instagram:** [@baki_aslnh](https://www.instagram.com/baki_aslnh/)
 - **E-posta:** [bakiaslanhan001@gmail.com](mailto:bakiaslanhan001@gmail.com)
 
